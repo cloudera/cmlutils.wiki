@@ -9,7 +9,13 @@
     "order": [
       "Home.md",
       "Design.md",
-      "Prerequisites.md"
+      "Prerequisites.md",
+      "Legacy-engine-migration.md",
+      "Steps-for-project-migration.md",
+      "Post-migration-guidelines.md",
+      "Batch-migration.md",
+      "Troubleshooting.md",
+      "FAQs.md"
     ]
   },
   "separator": ":-",
