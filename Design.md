@@ -1,0 +1,4 @@
+<img width="809" alt="Screenshot 2023-08-01 at 11 24 42 AM" src="https://github.com/cloudera/cmlutils/assets/15104580/12a35c28-6262-47ea-bd56-235f3986a993">
+
+Project migration requires a third machine (user laptop/Bastion host) with connectivity to both CDSW and CML. Project is first downloaded from CDSW to this intermediate machine using export command and then it is uploaded to the CML workspace using import command. The utility uses [cdswctl](https://docs.cloudera.com/machine-learning/cloud/cli/topics/ml-cli-client.html) client for login and creation of an ssh session and tunnel. It uses rsync for migration of project files through this tunnel. Project artifacts (models/jobs/applications) are migrated using APIs.
+Authentication is carried out using the API key provided during migration and only authorized users are allowed to migrate projects. The data in transit will remain encrypted as long as the workspace has https connection.
