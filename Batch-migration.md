@@ -4,3 +4,5 @@
 * Before initiating the batch migration, ensure that enough disk space is available on the host machine for downloading all or a batch of projects.
 * In case of failure during batch migration, although the script can be rerun, however to speed up the execution of the batch it is recommended to delete all the project-names already exported or imported from the configuration file.
 * Logs for each project are collected inside the individual project directory.
+
+**Note**: Batch migration scripts are provided for reference, it is not a feature of the utility. Feel free to modify as per your requirement. 
