@@ -1,4 +1,11 @@
 ### Install the utility on third machine or bastion host:
+
+**Development mode**
+1. Clone the repo and run `python3 -m pip install --editable .` .
+2. Check if the command `cmlutil` is running or not.
+3. By installing the CLI in editable mode, any changes done to the source code would reflect in real-time without the need for re-installing again.
+
+**For production**
 1. To install from `main` branch:
 ```
 python3 -m pip install git+https://github.com/cloudera/cmlutils@main
