@@ -4,7 +4,7 @@
 * [Rsync](https://rsync.samba.org/) should be installed.
 * Python version >=3.10.
 * Sufficient disk space to hold project contents. For stronger security, the disk and/or file system should be encrypted.
-* Set up custom CA certificates if required (Check Troubleshooting Section)
+* Set up custom CA certificates if required ([Check Troubleshooting Section](./Troubleshooting))
 
 ### The steps enumerated below apply to both the source and target workspaces:
 * Please make sure that you have rsync enabled runtime image (cloudera/ml-runtime-workbench-python3.9-standard-rsync) added to your CML workspace runtime catalog. The image is hosted on [DockerHub](https://hub.docker.com/r/cloudera/ml-runtime-workbench-python3.9-standard-rsync). If the rsync image is not readily accessible, it can be created from Dockerfile hosted [here](https://github.com/cloudera/community-ml-runtimes/blob/d8b834752e3dc37080ba49a0f42be07526deed28/workbench-rsync/Dockerfile) and hosted in any registry. If not, please ask your workspace admin to do that for you.
