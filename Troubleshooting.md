@@ -32,7 +32,7 @@ The process could be interrupted by sending a SIGINT to the PID returned. Please
 
 ### SSH Timeout Issues
 
-There might be a possibility that SSH timeout can happen during Project Migration (it can be during migration,creation of model/session/job ). In that case, please increase bastion-host's ssh config's `ServerAliveInterval`. Below is the sample command to increase the ssh timeout in ssh config 
+There might be a possibility that SSH timeout can happen during Project Migration (it can be during migration,creation of model/session/job ). In that case, please increase the `ServerAliveInterval` in `~/.ssh/config` of bastion-host . Below is the sample command to increase the ssh timeout in `~/.ssh/config`
     
     
       ServerAliveInterval 60 
