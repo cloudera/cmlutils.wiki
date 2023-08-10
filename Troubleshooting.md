@@ -29,3 +29,12 @@ There might be cases where the tool might be required to run as a separate proce
 This will print out the Process ID(PID) as well as append the logs to the mentioned stdout and stderr file locations.
 
 The process could be interrupted by sending a SIGINT to the PID returned. Please use `kill -INT <PID>` in that case.
+
+### SSH Timeout Issues
+
+There might be a possibility that SSH timeout can happen during Project Migration (it can be during migration,creation of model/session/job ). In that case, please increase bastion-host's ssh config's `ServerAliveInterval`. Below is the sample command to increase the ssh timeout in ssh config 
+    
+    
+      ServerAliveInterval 60 
+      ServerAliveCountMax 30
+     
