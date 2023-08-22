@@ -6,13 +6,6 @@
 * Sufficient disk space to hold project contents. For stronger security, the disk and/or file system should be encrypted.
 * Set up custom CA certificates if required ([Check Troubleshooting Section](./Troubleshooting))
 
-### The steps enumerated below apply to both the source and target workspaces:
-* Please make sure that you have rsync enabled runtime image (cloudera/ml-runtime-workbench-python3.9-standard-rsync) added to your CML workspace runtime catalog. The image is hosted on [DockerHub](https://hub.docker.com/r/cloudera/ml-runtime-workbench-python3.9-standard-rsync). If the rsync image is not readily accessible, it can be created from Dockerfile hosted [here](https://github.com/cloudera/community-ml-runtimes/blob/d8b834752e3dc37080ba49a0f42be07526deed28/workbench-rsync/Dockerfile) and hosted in any registry. If not, please ask your workspace admin to do that for you.
-* Please make sure that your default ssh public key is added under your user settings. If not, please add them in User Settings->Remote Editing->SSH public keys for session access. The default ssh public key should be available on your machine at `~/.ssh/\<something\>.pub`. The SSH public key must be uploaded to both CML/CDSW source and target workspaces.
-* If a ssh key pair doesn't already exist in your system, please create one.
-* It is recommended to avoid setting a passphrase for the ssh key because there are multiple instances in which ssh connection is established. If a passphrase is set, automation using the utility would be tedious.
-* The Legacy API key must be available and noted down with you. You will need this API key during migration. To generate a new key, head over to User Settings->API Keys->Legacy API key.
-
 ### Migration prerequisites:
 * All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
 * All the custom runtimes should be configured on target workspace prior to running project migration.
@@ -27,4 +20,9 @@
   5. General settings (SMTP settings)
 
 
-
+### Follow the steps below in both the source and target workspaces:
+* Please make sure that you have rsync enabled runtime image (cloudera/ml-runtime-workbench-python3.9-standard-rsync) added to your CML workspace runtime catalog. The image is hosted on [DockerHub](https://hub.docker.com/r/cloudera/ml-runtime-workbench-python3.9-standard-rsync). If the rsync image is not readily accessible, it can be created from Dockerfile hosted [here](https://github.com/cloudera/community-ml-runtimes/blob/d8b834752e3dc37080ba49a0f42be07526deed28/workbench-rsync/Dockerfile) and hosted in any registry. If not, please ask your workspace admin to do that for you.
+* Please make sure that your default ssh public key is added under your user settings. If not, please add them in User Settings->Remote Editing->SSH public keys for session access. The default ssh public key should be available on your machine at `~/.ssh/\<something\>.pub`. The SSH public key must be uploaded to both CML/CDSW source and target workspaces.
+* If a ssh key pair doesn't already exist in your system, please create one.
+* It is recommended to avoid setting a passphrase for the ssh key because there are multiple instances in which ssh connection is established. If a passphrase is set, automation using the utility would be tedious.
+* The Legacy API key must be available and noted down with you. You will need this API key during migration. To generate a new key, head over to User Settings->API Keys->Legacy API key.
