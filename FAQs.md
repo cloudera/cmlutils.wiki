@@ -17,9 +17,9 @@
 
 **A**: It means the utility cannot find a section for the “sample_project” inside `export-config.ini` or `import-config.ini` file. Add the section in the above files, section name is same as project name.
 
-**Q** How to migrate users/roles/groups?
+**Q** How to create users/roles/groups?
 
-**A** Steps to migrate users/roles/groups:
+**A** Steps to create users/roles/groups:
 1. In the Cloudera Management Console, click on 'User Management' and utilize the 'Upload Users' link in the action menu to create users in the control plane.
 <img width="1459" alt="Screenshot 2023-08-22 at 5 52 19 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/9399cfa4-c515-4491-b4e6-9b985d759fc9">
 
