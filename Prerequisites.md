@@ -14,7 +14,7 @@
 * The Legacy API key must be available and noted down with you. You will need this API key during migration. To generate a new key, head over to User Settings->API Keys->Legacy API key.
 
 ### Migration prerequisites:
-* All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#:~:text=Q%20How%20to%20create%20users/roles/groups%3F). 
+* All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
 * All the custom runtimes should be configured on target workspace prior to running project migration.
 * The user migrating the project should be an Admin/Owner/Collaborator of the project. Please note that the user migrating the project will become the owner of the project in the target CML workspace.
 * Please note that settings or configs outside of the project will not be migrated. These include:
