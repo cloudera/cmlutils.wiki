@@ -16,7 +16,7 @@
 ### Migration prerequisites:
 * All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
 * All the custom runtimes should be configured on target workspace prior to running project migration.
-* The user migrating the project should be an Admin/Owner/Collaborator of the project. Please note that the user migrating the project will become the owner of the project in the target CML workspace.
+* The user migrating the project should be an Admin/Owner/Collaborator of the project. Please note that the user migrating the project will become the owner of the project in the target CML workspace. To change ownership of project check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-change-ownership-of-the-project).
 * You can export the custom grafana dashboards from CDSW and import them to CML following the steps here [Export and import](https://grafana.com/docs/grafana/latest/dashboards/export-import/) .
 * Although the models/jobs/applications are created in a paused or stopped state in the destination workspace. It is recommended to halt all jobs/applications at the source CDSW before migration to prevent any data corruption.
 * The workspace-level settings found under the "Site Administration" tab will not be migrated through the utility. Administrators will need to manually configure these settings in the target workspace.
