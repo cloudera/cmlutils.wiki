@@ -2,3 +2,4 @@
 * After the migration, the Model API key and endpoint URL will be different from the source. Kindly ensure that you update all applications that utilize these APIs.
 * All the Models/Jobs/applications are created in paused or stopped state in the destination workspace, so all the artifacts should be restarted post migration. Before starting the Models, Jobs or Application in the destination workspace, the corresponding workloads should be stopped in the source workspace to avoid any data corruption if both are accessing the same data. 
 * Admins can change the ownership of the project post migration. Check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-change-ownership-of-the-project).
+* To add collaborators to the project follow the [steps](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-add-collaborators-to-the-project).
