@@ -17,7 +17,7 @@
 
 **A**: It means the utility cannot find a section for the “sample_project” inside `export-config.ini` or `import-config.ini` file. Add the section in the above files, section name is same as project name.
 
-**Q** ### How to create users/roles/groups?
+###Q How to create users/roles/groups?
 
 **A** Steps to create users/roles/groups:
 1. In the Cloudera Management Console, click on 'User Management' and utilize the 'Upload Users' link in the action menu to create users in the control plane.
