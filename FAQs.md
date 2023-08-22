@@ -15,4 +15,4 @@
 
 **Q**: How to fix the error “configparser.NoSectionError: No section: ‘sample_project’” ?
 
-**A**: It means the utility cannot find a section for the “sample_project” inside `export-config.ini` or `import-config.ini` file.
+**A**: It means the utility cannot find a section for the “sample_project” inside `export-config.ini` or `import-config.ini` file. Add the section in the above files, section name is same as project name.
