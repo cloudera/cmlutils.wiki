@@ -17,14 +17,15 @@
 * All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
 * All the custom runtimes should be configured on target workspace prior to running project migration.
 * The user migrating the project should be an Admin/Owner/Collaborator of the project. Please note that the user migrating the project will become the owner of the project in the target CML workspace.
-* Please note that settings or configs outside of the project will not be migrated. These include:
-   1. User quota and custom quota
-   2. Security configurations.
-   3. SMTP settings.
-   4. Public ssh keys.
-   5. Kerberos configuration.
-   6. Environment variables.
-   7. Engine/Runtime configuration.
+* You can export the custom grafana dashboards from CDSW and import them to CML following the steps here [Export and import](https://grafana.com/docs/grafana/latest/dashboards/export-import/) .
+* Although the models/jobs/applications are created in a paused or stopped state in the destination workspace. It is recommended to halt all jobs/applications at the source CDSW before migration to prevent any data corruption.
+* The workspace-level settings found under the "Site Administration" tab will not be migrated through the utility. Administrators will need to manually configure these settings in the target workspace.
+  
+  1. User quota and custom quota settings.
+  2. Runtime settings (Resource profile, Environment variables).
+  3. [Runtime addons ](https://docs.cloudera.com/machine-learning/cloud/runtimes/topics/ml-using-runtimes-addons.html)are now supported in CML instead of the [host mount](https://docs.cloudera.com/cdsw/1.9.2/engine-dependencies/topics/cdsw-mounting-additional-dependencies-from-the-host.html) feature of CDSW.
+  4. Security settings (Authentication settings - local, LDAP, SAML, Kerberos configuration.)
+  5. General settings (SMTP settings)
 
 
 
