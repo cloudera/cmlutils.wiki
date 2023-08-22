@@ -25,3 +25,22 @@
 
 2. Select 'Groups' and click the 'Create Group' button to generate groups within the control plane. For more information on user management visit [link](https://docs.cloudera.com/management-console/cloud/user-management/topics/mc-managing-user-access.html).
 3. You can add users to the groups and assign roles at the group level. The MLAdmin or MLUser roles are necessary to access CML services. For more details on CML specific roles visit [link](https://docs.cloudera.com/machine-learning/cloud/workspaces/topics/ml-workspaces-grant-user-access.html).
+
+#### Q: How to change ownership of the project?
+
+**A**: Only admins can change the ownership of the project either through UI or through APIv2. To change ownership through the UI, access Project Settings → General → Project Owner (dropdown). Once you've updated the owner, click the "Update Project" button.
+
+<img width="1001" alt="Screenshot 2023-08-21 at 5 21 41 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/cfa45abb-0567-4bf6-9591-0410d705cd91">
+
+To modify ownership through APIv2, navigate to User Settings → API Keys → Swagger UI. Generate an API Key on the same page as well.
+
+<img width="1443" alt="Screenshot 2023-08-21 at 5 49 40 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/fc4e46ba-8934-4c0c-9c0f-064adffbbaa7">
+
+In the Swagger UI, begin by clicking the "Authorize" button and input the bearer API key in the format "Bearer <API key>".
+Retrieve the project ID using the "get projects" API (GET - /api/v2/projects).
+Employ the PATCH API (/api/v2/projects/{project.id}) to update the project owner.
+
+<img width="1508" alt="Screenshot 2023-08-21 at 6 13 45 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/cd6a640c-8d3f-45e8-976e-49fadae5a6f9">
+
+
+
