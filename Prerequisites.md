@@ -1,12 +1,13 @@
 ### A third machine (user laptop/Bastion host) should have following configurations:
 * Unix like system (MacOS or Linux)
-* Connectivity to both CDSW and CML.
+* Connectivity to both Source and Target.
 * [Rsync](https://rsync.samba.org/) should be installed.
 * Python version >=3.10.
 * Sufficient disk space to hold project contents. For stronger security, the disk and/or file system should be encrypted.
 * Set up custom CA certificates if required ([Check Troubleshooting Section](./Troubleshooting))
 
 ### Migration prerequisites:
+* Create a CML Workspace on the Target with the configuration similar to Source Workspace.
 * All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
 * All the custom runtimes should be configured on target workspace prior to running project migration.
 * The user migrating the project should be an Admin/Owner/Collaborator of the project. Please note that the user migrating the project will become the owner of the project in the target CML workspace. To change ownership of the project check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-change-ownership-of-the-project).
