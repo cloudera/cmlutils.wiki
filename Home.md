@@ -8,5 +8,5 @@ CDSW - CML | CDSW | 1.10.2 | CML Public Cloud (AWS) | 2.0.40 & onwards
 CDSW - CML | CDSW | 1.10.2 | CML Private Cloud | 1.5.1-CHF1 & onwards
 CML - CML | CML Private Cloud | 1.5.0 | CML Private Cloud | 1.5.1-CHF1 & onwards
 
-For CDSW Versions Upgrade to 1.10.2, please refer [FAQs](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-upgrade-from-older-versions-of-cdsw-to-cdsw-to-1102)
+For CDSW Upgrade to 1.10.2, please refer [FAQs](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-upgrade-from-older-versions-of-cdsw-to-cdsw-to-1102)
 
