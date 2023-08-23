@@ -6,20 +6,19 @@ It would help to get answers to following questions on customer setup for planni
 * Will a single user or team be migrated to CML in one shot or in batches. Recommendation is to migrate a user or team to target CML in one shot to avoid confusion on tracking where projects are running and this complexity will need to be borne by end users. Same project cannot be used in source and target CML simultaneously. 
 * List of users, teams and projects need to be tracked
 * For each project
-** Should know size of each project to estimate storage capacity on bastion host
-** If batch migration , total of each project size needs to be considered for estimating storage capacity
-** How many models, applications, jobs, sessions are running pre-migration needs to be tracked. This will be required for validation post migration. Validation and starting workloads is manual and is left to PS or customer 
-** If customer is running third party apps or services within an CDSW application or model, then they will need to plan for testing this n CML before kickstarting project migration
-** For each round of project migration
-*** Make sure workspace settings are in sync - https://github.com/cloudera/cmlutils/wiki/Prerequisites#migration-prerequisites
-*** Make sure CDSW project files are backed up 
+   > Should know size of each project to estimate storage capacity on bastion host. 
+   > If batch migration , total of each project size needs to be considered for estimating storage capacity 
+   > How many models, applications, jobs, sessions are running pre-migration needs to be tracked. This will be required for validation post migration. Validation and starting workloads is manual and is left to PS or customer 
+   > If customer is running third party apps or services within an CDSW application or model, then they will need to plan for testing this n CML before kickstarting project migration
+* For each round of project migration
+   > Make sure workspace settings are in sync - https://github.com/cloudera/cmlutils/wiki/Prerequisites#migration-prerequisites
+   > Make sure CDSW project files are backed up 
 
 
 * Users / Group 
-** How many total users in each CDSW cluster needs to be migrated?
-** Will admins be running the tool or end users or both?
-** If admins, then they will need to change owner for projects post migration manually
-** Is the customer using Local Teams or CDP Teams in CDSW / CML which is not backed by an LDAP group ? If using this, its the responsibility of Admins to keep the Users and Groups in Sync post migration. To avoid this, make sure CDP Groups and CML Teams are always backed by an LDAP group
+  Q) How many total users in each CDSW cluster needs to be migrated?
+  Q) Will admins be running the tool or end users or both? If admins, then might  need to change owner for projects post migration to original Owner through CML API manually post migration
+  Q) Is the customer using Local Teams or CDP Teams in CDSW / CML which is not backed by an LDAP group ? If using this, its the responsibility of Admins to keep the Users and Groups in Sync post migration. To avoid this, make sure CDP Groups and CML Teams are always backed by an LDAP group
 
 
 ### A third machine (user laptop/Bastion host) should have following configurations:
