@@ -1,3 +1,4 @@
+* In target Workspace, validate # of Project Files and File size, Project settings
 * In the target workspace, the user's public SSH key (User Settings -> Outbound SSH) will be different from the source. Please remember to update the SSH key in all external locations, such as the github repository.
 * After the migration, the Model API key and endpoint URL will be different from the source. Kindly ensure that you update all applications that utilize these APIs.
 * All the Models/Jobs/applications are created in paused or stopped state in the destination workspace, so all the artifacts should be restarted post migration. Before starting the Models, Jobs or Application in the destination workspace, the corresponding workloads should be stopped in the source workspace to avoid any data corruption if both are accessing the same data. 
