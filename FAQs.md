@@ -62,6 +62,7 @@ You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collabor
 
 E.g 
 CDSW 1.6 will go through this path 1.6 -> 1.8 and 1.8 -> 1.10.2
+
 CDSW 1.8 will go through 1.8 -> 1.10.2
 
 
