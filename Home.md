@@ -10,4 +10,3 @@ CML - CML | CML Private Cloud | 1.5.0 | CML Private Cloud | 1.5.1-CHF1 & onwards
 
 </div><br /></b>
 
-**Disclaimer**: 1.0.0 is a beta release of project migration.
