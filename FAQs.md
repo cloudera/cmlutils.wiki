@@ -26,6 +26,9 @@
 2. Select 'Groups' and click the 'Create Group' button to generate groups within the control plane. For more information on user management visit [link](https://docs.cloudera.com/management-console/cloud/user-management/topics/mc-managing-user-access.html).
 3. You can add users to the groups and assign roles at the group level. The MLAdmin or MLUser roles are necessary to access CML services. For more details on CML specific roles visit [link](https://docs.cloudera.com/machine-learning/cloud/workspaces/topics/ml-workspaces-grant-user-access.html).
 4. The above process will sync users to the CDP control plane. To sync users from the control plane to the CML workspace, click on the `Run Sync Now` button under the `Site Administration -> Users` tab.
+5. Validate all settings are migrated for the user to target CML workspace - SSH settings, Env vars..etc
+
+
 
 #### Q: How to change ownership of the project?
 
