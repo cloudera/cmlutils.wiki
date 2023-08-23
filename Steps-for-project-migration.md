@@ -36,12 +36,12 @@ apiv1_key=user-2-api-key
 
 [Project-C] # Uses [DEFAULT] configuration as it doesn't have specific configuration
 ```
-Configuration used:
-1. username: username of the user who is migrating the project. (Mandatory)
-2. url: Source workspace URL (Mandatory)
-3. apiv1_key: Source API v1/Legacy API key (Mandatory)
-4. output_dir: temporary directory on the local machine where the project data/metadata would be stored. (Mandatory)
-5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
+> Configuration used:
+> 1. username: username of the user who is migrating the project. (Mandatory)
+> 2. url: Source workspace URL (Mandatory)
+> 3. apiv1_key: Source API v1/Legacy API key (Mandatory)
+> 4. output_dir: temporary directory on the local machine where the project data/metadata would be stored. (Mandatory)
+> 5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
 
 * If you wish to skip certain files or directories during export, create `.exportignore` file at the root of CDSW project (i.e. /home/cdsw). The `.exportignore` file follows the same semantics as that of `.gitgnore`.
 
