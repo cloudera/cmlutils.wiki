@@ -1,5 +1,26 @@
  ### Legacy engine to runtime migration
-The legacy engine is transitioned to an ML runtime based on the table below.
+
+Legacy engine to runtime migration helps to migrate the ML workloads from legacy engines (to be deprecated) to runtimes. Below mentioned are the details for smooth migration
+
+#### Pre-Requisite 
+
+`<home-directory>/.cmlutils/import-config.ini` is mandatory to populate the engine to runtime mapping.  
+
+#### Steps to populate legacy engine to runtime mapping
+
+
+* Run the command 
+> * ``cmlutil helpers populate_engine_runtimes_mapping`` to populate the mapping
+> * Above command creates  `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json`. Please make sure the tool is having necessary write permissions to create/update the file in the `<home-directory>/.cmlutils/` folder.
+
+* Run the export command
+> * Export command automatically picks up the available `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` and prepares the metadata accordingly.
+> * `cmlutil project export -p <project-name>` is the command in the discussion
+* Run the import command
+> * Now running the import command will make sure ML Workloads with legacy engines are automatically migrated to runtimes.
+> * `cmlutil project import -p <project-name>` is the command in the discussion
+
+#### A Sample `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` looks as below
 
 | Legacy Engine | ML Runtime |
 | --- | --- |
@@ -8,7 +29,9 @@ The legacy engine is transitioned to an ML runtime based on the table below.
 | r | ml-runtime-workbench-r4.1-standard:2023.05.2-b7 |
 | scala | ml-runtime-workbench-scala2.11-standard:2023.05.2-b7 |
 
-The mapping can be found in the `cmlutils/constants.py` file, and if you want to make changes to it, you can either modify the constants.py file directly or modify the `runtime_identifier` entry in the metadata files generated after using the export command.
+#### Modifying contents of the mapping
+The mapping in the `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` file can be edited to customise the runtimes mapping as required.
+
 
 ### Legacy engine to engine migration
-Projects using the legacy engine can be migrated to engine based projects by removing the legacy engine to ML runtime mapping in the `cmlutils/constants.py` file. The LEGACY_ENGINE_MAP in constants.py file should be an empty map for this.
+Projects using the legacy engine can be migrated to engine based projects by emptying `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` i.e contents of the json should be `{}`
