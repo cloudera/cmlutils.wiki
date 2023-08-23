@@ -15,6 +15,11 @@ python3 -m pip install git+https://github.com/cloudera/cmlutils@main
 python3 -m pip install git+https://github.com/cloudera/cmlutils@<branch-name>
 ```
 
+### Pre-Migration Step/s
+
+* Please carefully go through [Legacy Engine Migration](https://github.com/cloudera/cmlutils/wiki/Legacy-engine-migration)
+
+
 ### Export steps:
 * Create `export-config.ini` file inside `<home-dir>/.cmlutils` directory. Inside the `export-config.ini` file, create a section for each project, where you can include project-specific configurations. For common configurations shared across projects, place them in the DEFAULT section.
 * Example export-config.ini file:
