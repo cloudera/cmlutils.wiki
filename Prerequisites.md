@@ -13,7 +13,7 @@
   > To Create Workspace on Private Cloud : https://docs.cloudera.com/machine-learning/1.5.1/workspaces-privatecloud/topics/ml-pvc-provision-ml-workspace.html
 
 * All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
-* All the custom runtimes should be configured on target workspace prior to running project migration.
+* All the custom runtimes should be configured on target workspace prior to running project migration. To Create a new custom runtime refer [here](https://docs.cloudera.com/machine-learning/cloud/runtimes/topics/ml-creating-a-customized-runtimes-image.html) and to add custom runtimes to catalog refer [here](https://docs.cloudera.com/machine-learning/cloud/runtimes/topics/ml-registering-customized-runtimes.html).
 * The user migrating the project should be an Admin/Owner/Collaborator of the project. Please note that the user migrating the project will become the owner of the project in the target CML workspace. To change ownership of the project check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-change-ownership-of-the-project).
 * Although the models/jobs/applications are created in a paused or stopped state in the destination workspace. It is recommended to halt all jobs/applications at the source CDSW before migration to prevent any data corruption.
 * The workspace-level settings found under the "Site Administration" tab will not be migrated through the utility. Administrators will need to manually configure these settings in the target workspace.
