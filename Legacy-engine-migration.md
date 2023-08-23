@@ -50,3 +50,12 @@ Projects using the legacy engine can be migrated to engine based projects by fol
 
 Legacy Engines are deprecated since June 2021 and are removed in recent releases. Starting with version 2.0.38, on new workspaces Legacy Engines are disabled by default and no Legacy Engine image is registered in the workspace. Cloudera recommends using ML Runtimes for all new projects, and urges customers to migrate existing Engine-based projects to ML Runtimes. Refer [this](https://docs.cloudera.com/machine-learning/cloud/engines/topics/ml-runtimes-vs-engines.html)
 
+#### Runtimes using EOS Kernels
+
+Python 3.6,3.7 are EOS by the community and Cloudera is not maintaining the kernels beyond that point. 
+
+* If you are still willing to use these runtimes, you can build a self maintained custom PBJ Runtime. 
+https://docs.cloudera.com/machine-learning/1.5.1/runtimes/topics/ml-pbj-workbench-dockerfile.html
+ 
+* Other option is to use the ActiveState Platform to build a custom ML Runtime that you can register directly in CML.
+https://blog.cloudera.com/how-to-ensure-supply-chain-security-for-ai-applications/
