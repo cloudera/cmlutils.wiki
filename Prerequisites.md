@@ -8,10 +8,9 @@
 
 ### Migration prerequisites:
 * Create a CML Workspace on the Target with the configuration similar to Source Workspace.
-  > To Create Workspace on Public Cloud (AWS) .
-      * https://docs.cloudera.com/machine-learning/cloud/workspaces/topics/ml-provision-workspaces.html
-  > To Create Workspace on Private Cloud
-      * https://docs.cloudera.com/machine-learning/1.5.1/workspaces-privatecloud/topics/ml-pvc-provision-ml-workspace.html
+  > To Create Workspace on Public Cloud (AWS) : https://docs.cloudera.com/machine-learning/cloud/workspaces/topics/ml-provision-workspaces.html
+
+  > To Create Workspace on Private Cloud : https://docs.cloudera.com/machine-learning/1.5.1/workspaces-privatecloud/topics/ml-pvc-provision-ml-workspace.html
 
 * All the users/roles/groups should be created on target workspace before starting the migration. For more details check the [FAQs section](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-create-usersrolesgroups). 
 * All the custom runtimes should be configured on target workspace prior to running project migration.
