@@ -29,11 +29,14 @@
 
 #### Q: How to change ownership of the project?
 
-**A**: Only admins can change the ownership of the project either through UI or through APIv2. To change ownership through the UI, access Project Settings → General → Project Owner (dropdown). Once you've updated the owner, click the "Update Project" button.
+**A**: Only admins can change the ownership of the project either through UI or through APIv2. To change ownership through the UI (Only applicable for Public Cloud), access Project Settings → General → Project Owner (dropdown). Once you've updated the owner, click the "Update Project" button.
 
 <img width="1001" alt="Screenshot 2023-08-21 at 5 21 41 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/cfa45abb-0567-4bf6-9591-0410d705cd91">
 
-To modify ownership through APIv2, navigate to User Settings → API Keys → Swagger UI. Generate an API Key on the same page as well.
+To modify ownership through APIv2, 
+
+* Via Script : Please refer the example [script](https://github.com/cloudera/cmlutils/blob/main/examples/transfer_project_ownership.py).
+* Via Swagger UI : Navigate to User Settings → API Keys → Swagger UI. Generate an API Key on the same page as well.
 
 <img width="1443" alt="Screenshot 2023-08-21 at 5 49 40 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/fc4e46ba-8934-4c0c-9c0f-064adffbbaa7">
 
