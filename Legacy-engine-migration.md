@@ -36,8 +36,8 @@ Legacy engine to runtime migration helps to migrate the ML workloads from legacy
    The mapping in the `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` file can be edited to customise the runtimes mapping as required.
 
 
-### Legacy engine to engine migration
-Projects using the legacy engine can be migrated to engine based projects by follwing below process
+### Legacy engine to engine migration (Applicable only for Private Cloud)
+Projects using the legacy engine can be migrated to engine based projects by following below process
 
 1. Create an empty `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` i.e contents of the json should be `{}`
 2. Run the export command
