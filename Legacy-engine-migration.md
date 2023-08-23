@@ -42,3 +42,11 @@ Projects using the legacy engine can be migrated to engine based projects by fol
 1. Create an empty `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` i.e contents of the json should be `{}`
 2. Run the export command
 3. Run the import command
+
+
+### Disclaimer
+
+#### Public Cloud
+
+Legacy Engines are deprecated since June 2021 and are removed in recent releases. Starting with version 2.0.38, on new workspaces Legacy Engines are disabled by default and no Legacy Engine image is registered in the workspace. Cloudera recommends using ML Runtimes for all new projects, and urges customers to migrate existing Engine-based projects to ML Runtimes. Refer [this](https://docs.cloudera.com/machine-learning/cloud/engines/topics/ml-runtimes-vs-engines.html)
+
