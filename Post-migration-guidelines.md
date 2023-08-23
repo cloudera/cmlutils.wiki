@@ -1,4 +1,4 @@
-* In target Workspace, validate # of Project Files and File size, Project settings
+* In the target workspace, validate # of Project Files and File size, Project settings
 * In the target workspace, the user's public SSH key (User Settings -> Outbound SSH) will be different from the source. Please remember to update the SSH key in all external locations, such as the github repository.
 * After the migration, the Model API key and endpoint URL will be different from the source. Kindly ensure that you update all applications that utilize these APIs.
 * Jobs in Target Workspace will have spark addon enabled by default. Please disable or change the spark version if needed.
