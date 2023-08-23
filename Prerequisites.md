@@ -6,13 +6,13 @@ It would help to get answers to following questions on customer setup for planni
 * Will a single user or team be migrated to CML in one shot or in batches. Recommendation is to migrate a user or team to target CML in one shot to avoid confusion on tracking where projects are running and this complexity will need to be borne by end users. Same project cannot be used in source and target CML simultaneously. 
 * List of users, teams and projects need to be tracked
 * For each project
-   > Should know size of each project to estimate storage capacity on bastion host. 
-   > If batch migration , total of each project size needs to be considered for estimating storage capacity 
-   > How many models, applications, jobs, sessions are running pre-migration needs to be tracked. This will be required for validation post migration. Validation and starting workloads is manual and is left to PS or customer 
-   > If customer is running third party apps or services within an CDSW application or model, then they will need to plan for testing this n CML before kickstarting project migration
+   1) Should know size of each project to estimate storage capacity on bastion host. 
+   2) If batch migration , total of each project size needs to be considered for estimating storage capacity 
+   3) How many models, applications, jobs, sessions are running pre-migration needs to be tracked. This will be required for validation post migration. Validation and starting workloads is manual and is left to PS or customer 
+   4) If customer is running third party apps or services within an CDSW application or model, then they will need to plan for testing this n CML before kickstarting project migration
 * For each round of project migration
-   > Make sure workspace settings are in sync - https://github.com/cloudera/cmlutils/wiki/Prerequisites#migration-prerequisites
-   > Make sure CDSW project files are backed up 
+   1) Make sure workspace settings are in sync - https://github.com/cloudera/cmlutils/wiki/Prerequisites#migration-prerequisites
+   2) Make sure CDSW project files are backed up 
 
 
 * Users / Group 
