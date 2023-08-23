@@ -4,7 +4,7 @@ Legacy engine to runtime migration helps to migrate the ML workloads from legacy
 
 1. #### Pre-Requisite 
 
-`<home-directory>/.cmlutils/import-config.ini` is mandatory to populate the engine to runtime mapping.  
+`<home-directory>/.cmlutils/import-config.ini` is mandatory to populate the engine to runtime mapping. Please refer [this](https://github.com/cloudera/cmlutils/wiki/Steps-for-project-migration#import-steps)
 
 2. #### Steps to populate legacy engine to runtime mapping
 
