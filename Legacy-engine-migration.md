@@ -10,15 +10,15 @@ Legacy engine to runtime migration helps to migrate the ML workloads from legacy
 
 
 * Run the command 
-> * ``cmlutil helpers populate_engine_runtimes_mapping`` to populate the mapping
-> * Above command creates  `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json`. Please make sure the tool is having necessary write permissions to create/update the file in the `<home-directory>/.cmlutils/` folder.
+  > * ``cmlutil helpers populate_engine_runtimes_mapping`` to populate the mapping
+  > * Above command creates  `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json`. Please make sure the tool is having necessary write permissions to create/update the file in the `<home-directory>/.cmlutils/` folder.
 
 * Run the export command
-> * Export command automatically picks up the available `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` and prepares the metadata accordingly.
-> * `cmlutil project export -p <project-name>` is the command in the discussion
+  > * Export command automatically picks up the available `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` and prepares the metadata accordingly.
+  > * `cmlutil project export -p <project-name>` is the command in the discussion
 * Run the import command
-> * Now running the import command will make sure ML Workloads with legacy engines are automatically migrated to runtimes.
-> * `cmlutil project import -p <project-name>` is the command in the discussion
+  > * Now running the import command will make sure ML Workloads with legacy engines are automatically migrated to runtimes.
+  > * `cmlutil project import -p <project-name>` is the command in the discussion
 
 3. #### A Sample `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` looks as below
 
