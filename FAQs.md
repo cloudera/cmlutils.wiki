@@ -58,12 +58,10 @@ You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collabor
 
 #### Q: How to Upgrade from older versions of CDSW to CDSW to 1.10.2 
 
-**A**: CDSW releases certifies n-1 to n and n-2 to n Upgrades. Hence, identify the shortest path to upgrade to CDSW 1.10.2
+**A**: Cloudera Data Science Workbench only supports upgrades to version n from the previous two versions (n-1 and n-2). If you are using a lower version, you must first upgrade to version n-2, or n-1 and then upgrade to version n. Hence, identify the shortest path to upgrade to CDSW 1.10.2. Refer [this](https://docs.cloudera.com/cdsw/1.10.2/upgrade/topics/cdsw-upgrade-parcel.html)
 
-E.g 
-CDSW 1.6 will go through this path 1.6 -> 1.8 and 1.8 -> 1.10.2
+E.g CDSW 1.6 -> CDSW 1.10.2 Can take upgrade path of 1.6 -> 1.8 and 1.8 -> 1.10.2
 
-CDSW 1.8 will go through 1.8 -> 1.10.2
 
 
 
