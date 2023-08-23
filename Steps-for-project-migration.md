@@ -23,14 +23,18 @@ python3 -m pip install git+https://github.com/cloudera/cmlutils@<branch-name>
 url=<Source-Workspace-url>
 output_dir=~/Documents/temp_dir
 ca_path=~/Documents/custom-ca-source.pem
+username=user-default
+apiv1_key=default-dummy-key
 
 [Project-A]
 username=user-1
-apiv1_key=umxma76ilel6pgm36zacrx2bywakflvz
+apiv1_key=user1-api-key
 
 [Project-B]
 username=user-2
-apiv1_key=fmxma76ilel6pgm36zacrx2bywaklopq
+apiv1_key=user-2-api-key
+
+[Project-C] # Uses [DEFAULT] configuration as it doesn't have specific configuration
 ```
 Configuration used:
 1. username: username of the user who is migrating the project. (Mandatory)
