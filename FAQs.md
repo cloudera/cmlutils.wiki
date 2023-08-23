@@ -60,7 +60,7 @@ You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collabor
 
 **A**: Cloudera Data Science Workbench only supports upgrades to version n from the previous two versions (n-1 and n-2). If you are using a lower version, you must first upgrade to version n-2, or n-1 and then upgrade to version n. Hence, identify the shortest path to upgrade to CDSW 1.10.2. Refer [this](https://docs.cloudera.com/cdsw/1.10.2/upgrade/topics/cdsw-upgrade-parcel.html)
 
-E.g CDSW 1.6 -> CDSW 1.10.2 Can take upgrade path of 1.6 -> 1.8 and 1.8 -> 1.10.2
+If you are an older version than 1.10.0 and need to supported upgrade paths, please reach out to <peter.ableda@cloudera.com> and <chrisv@cloudera.com>
 
 
 
