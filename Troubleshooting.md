@@ -11,7 +11,7 @@ The migration script internally uses cdswctl which relies on systemwide configur
 2. Select `System` in the left-hand column.
 3. Open `File` > `Import Items` and import the certificate files into the `System` keychain.
 4. The certificate should now show with a **red X**. That means it is entrusted. To provide trust, double-click the certificate. Under `Trust`, change the setting at the top (When using this certificate) to `Always Trust`.
-Note: For the utility to run with custom certs on MacOS, the user would need to add the cert in keychain as well as pass the cert (ca_path) inside `export/import-config.ini` file. The reason being python is not able to pick up system-wide certificates in MacOS.
+Note: For the utility to run with custom certs on MacOS, the user would need to add the cert in keychain as well as pass the cert (ca_path) inside `export-config.ini & import-config.ini` file. The reason being python is not able to pick up system-wide certificates in MacOS.
 
 ### Retrying a successful/failed migration
 The utility has been meticulously designed to resume the export/import operation from the exact point where it left off in the event of failures.
