@@ -16,9 +16,9 @@ It would help to get answers to following questions on customer setup for planni
 
 
 * Users / Group 
-  Q) How many total users in each CDSW cluster needs to be migrated?
-  Q) Will admins be running the tool or end users or both? If admins, then might  need to change owner for projects post migration to original Owner through CML API manually post migration
-  Q) Is the customer using Local Teams or CDP Teams in CDSW / CML which is not backed by an LDAP group ? If using this, its the responsibility of Admins to keep the Users and Groups in Sync post migration. To avoid this, make sure CDP Groups and CML Teams are always backed by an LDAP group
+  1) How many total users in each CDSW cluster needs to be migrated?
+  2) Will admins be running the tool or end users or both? If admins, then might  need to change owner for projects post migration to original Owner through CML API manually post migration
+  3) Is the customer using Local Teams or CDP Teams in CDSW / CML which is not backed by an LDAP group ? If using this, its the responsibility of Admins to keep the Users and Groups in Sync post migration. To avoid this, make sure CDP Groups and CML Teams are always backed by an LDAP group
 
 
 ### A third machine (user laptop/Bastion host) should have following configurations:
