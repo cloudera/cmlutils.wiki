@@ -8,5 +8,4 @@ CDSW - CML | CDSW | 1.10.2 | CML Public Cloud (AWS) | 2.0.40 & onwards
 CDSW - CML | CDSW | 1.10.2 | CML Private Cloud | 1.5.1-CHF1 & onwards
 CML - CML | CML Private Cloud | 1.5.0 | CML Private Cloud | 1.5.1-CHF1 & onwards
 
-</div><br /></b>
 
