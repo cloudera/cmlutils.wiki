@@ -4,7 +4,7 @@ Legacy engine to runtime migration helps to migrate the ML workloads from legacy
 
 1. #### Pre-Requisite 
 
-Create `<home-directory>/.cmlutils/import-config.ini` file to populate the engine to runtime mapping. Please refer [this](https://github.com/cloudera/cmlutils/wiki/Steps-for-project-migration#import-steps)
+   Create `<home-directory>/.cmlutils/import-config.ini` file to populate the engine to runtime mapping. Please refer [this](https://github.com/cloudera/cmlutils/wiki/Steps-for-project-migration#import-steps)
 
 2. #### Steps to populate legacy engine to runtime mapping
 
@@ -22,16 +22,18 @@ Create `<home-directory>/.cmlutils/import-config.ini` file to populate the engin
 
 3. #### A Sample `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` looks as below
 
-   ```{
+   ```
+      {
        "python3": "docker.repository.cloudera.com/cloudera/cdsw/ml-runtime-workbench-python3.9-standard:2022.11.2-b2",
        "python2": "docker.repository.cloudera.com/cloudera/cdsw/ml-runtime-workbench-python3.9-standard:2022.11.2-b2",
        "r": "docker.repository.cloudera.com/cloudera/cdsw/ml-runtime-workbench-r4.1-standard:2022.11.2-b2",
        "scala": "docker.repository.cloudera.com/cloudera/cdsw/ml-runtime-workbench-scala2.11-standard:2022.11.2-b2",
        "default": "docker.repository.cloudera.com/cloudera/cdsw/ml-runtime-workbench-python3.9-standard:2023.05.2-b7"
-    }```
+      }
+    ```
 
 4. #### Modifying contents of the mapping
-The mapping in the `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` file can be edited to customise the runtimes mapping as required.
+   The mapping in the `<home-directory>/.cmlutils/legacy_engine_runtime_constants.json` file can be edited to customise the runtimes mapping as required.
 
 
 ### Legacy engine to engine migration
