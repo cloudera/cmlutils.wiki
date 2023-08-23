@@ -1,6 +1,6 @@
  ### Legacy engine to runtime migration
 
-Legacy engine to runtime migration helps to migrate the ML workloads from legacy engines (to be deprecated) to runtimes. Below mentioned are the details for smooth migration
+Legacy engine to runtime migration helps to migrate the ML workloads from legacy engines (to be deprecated) to ml runtimes. Below mentioned are the details for smooth migration
 
 1. #### Pre-Requisite 
 
