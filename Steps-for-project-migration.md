@@ -43,13 +43,13 @@ apiv1_key=user-2-api-key
 > 4. output_dir: temporary directory on the local machine where the project data/metadata would be stored. (Mandatory)
 > 5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
 
-* If you wish to skip certain files or directories during export, create `.exportignore` file at the root of CDSW project (i.e. /home/cdsw). The `.exportignore` file follows the same semantics as that of `.gitgnore`.
+* If you wish to skip certain files or directories during export, create `.exportignore` file at the root of Source project (i.e. /home/cdsw). The `.exportignore` file follows the same semantics as that of `.gitgnore`.
 
 * To export the project run the following command:
 ```
 cmlutil project export -p "Project-A" 
 or
-cmlutil project export -p "Project-B"
+cmlutil project export -p "Project-C"
 ```
 Note: Project-name above should match one of the section names in the export-config.ini file.
 
@@ -79,12 +79,12 @@ apiv1_key=user-2-api-key
 
 [Project-C] # Uses [DEFAULT] configuration as it doesn't have specific configuration
 ```
-Configuration used:
-1. username: username of a user who is migrating the project. (Mandatory)
-2. url: Target workspace URL (Mandatory)
-3. apiv1_key: Target API v1/Legacy API key (Mandatory)
-4. output_dir: temporary directory on the local machine from where the project will be uploaded. (Mandatory)
-5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
+> Configuration used:
+> 1. username: username of a user who is migrating the project. (Mandatory)
+> 2. url: Target workspace URL (Mandatory)
+> 3. apiv1_key: Target API v1/Legacy API key (Mandatory)
+> 4. output_dir: temporary directory on the local machine from where the project will be uploaded. (Mandatory)
+> 5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
 
 * To import the project run the following command:
 ```
