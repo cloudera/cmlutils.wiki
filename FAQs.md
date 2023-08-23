@@ -38,13 +38,13 @@ To modify ownership through APIv2,
 * Via Script : Please refer the example [script](https://github.com/cloudera/cmlutils/blob/main/examples/transfer_project_ownership.py).
 * Via Swagger UI : Navigate to User Settings → API Keys → Swagger UI. Generate an API Key on the same page as well.
 
-<img width="1443" alt="Screenshot 2023-08-21 at 5 49 40 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/fc4e46ba-8934-4c0c-9c0f-064adffbbaa7">
+  > <img width="1443" alt="Screenshot 2023-08-21 at 5 49 40 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/fc4e46ba-8934-4c0c-9c0f-064adffbbaa7">
 
-In the Swagger UI, begin by clicking the "Authorize" button and input the bearer API key in the format `Bearer API-key`.
-Retrieve the project ID using the API `GET - /api/v2/projects`.
-Employ the PATCH API `/api/v2/projects/{project.id}` to update the project owner.
+  > In the Swagger UI, begin by clicking the "Authorize" button and input the bearer API key in the format `Bearer API-key`.
+  > Retrieve the project ID using the API `GET - /api/v2/projects`.
+  > Employ the PATCH API `/api/v2/projects/{project.id}` to update the project owner.
 
-<img width="1508" alt="Screenshot 2023-08-21 at 6 13 45 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/cd6a640c-8d3f-45e8-976e-49fadae5a6f9">
+  > <img width="1508" alt="Screenshot 2023-08-21 at 6 13 45 PM" src="https://github.com/cloudera/cmlutils/assets/15104580/cd6a640c-8d3f-45e8-976e-49fadae5a6f9">
 
 #### Q: How to add collaborators to the project?
 
