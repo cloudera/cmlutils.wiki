@@ -53,4 +53,14 @@ To add collaborators through the UI, access the collaborators tab within a speci
 You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collaborators​/{username}` to add collaborators to the project.
 
 
+#### Q: How to Upgrade from older versions of CDSW to CDSW to 1.10.2 
+
+**A**: CDSW releases certifies n-1 to n and n-2 to n Upgrades. Hence, identify the shortest path to upgrade to CDSW 1.10.2
+
+E.g 
+CDSW 1.6 will go through this path 1.6 -> 1.8 and 1.8 -> 1.10.2
+CDSW 1.8 will go through 1.8 -> 1.10.2
+
+
+
 
