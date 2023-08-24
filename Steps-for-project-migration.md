@@ -19,6 +19,11 @@ python3 -m pip install git+https://github.com/cloudera/cmlutils@<branch-name>
 
 * Please carefully go through [Legacy Engine Migration](https://github.com/cloudera/cmlutils/wiki/Legacy-engine-migration)
 
+### Pre-Export Validations
+
+* Check if user exists and is authorised to migrate the project
+* Rsync Custom Runtime is available in Source Runtime Catalog
+* Check if the Intermediate/Bastion machine has sufficient disk space available to download the project.
 
 ### Export steps:
 * Create `export-config.ini` file inside `<home-dir>/.cmlutils` directory. Inside the `export-config.ini` file, create a section for each project, where you can include project-specific configurations. For common configurations shared across projects, place them in the DEFAULT section.
@@ -60,6 +65,13 @@ Note: Project-name above should match one of the section names in the export-con
 
 * Folder with the project name will be created inside the output directory `(~/Documents/temp_dir)`. If the project folder already exists, then the data will be overwritten.
 * All the project files, artifacts and logs corresponding to the project will be downloaded in the project folder.
+
+### Pre-Import Validations
+
+* Check if user exists and is authorised to migrate the project
+* Rsync Custom Runtime is available in Target Runtime Catalog
+* Check if local output directory and project metadata file exists on the Intermediate/Bastion machine.
+
 
 ### Import Steps:
 * Create `import-config.ini` file inside `<home-dir>/.cmlutils` directory. Inside the `import-config.ini` file, create a section for each project, where you can include project-specific configurations. For common configurations shared across projects, place them in the DEFAULT section.
