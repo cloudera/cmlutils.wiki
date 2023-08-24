@@ -12,7 +12,7 @@ It would help to get answers to following questions on customer setup for planni
    4) If customer is running third party apps or services within an Source(CDSW/CML) application or model, then they will need to plan for testing this in Target CML before kickstarting project migration.
 * For each round of project migration
    1) Make sure workspace settings are in sync - https://github.com/cloudera/cmlutils/wiki/Prerequisites#migration-prerequisites
-   2) Make sure CDSW project files are backed up 
+   2) Make sure Source (CDSW/CML) project files are backed up 
 
 
 * Users / Group 
