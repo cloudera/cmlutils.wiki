@@ -59,7 +59,7 @@ To add collaborators through the UI, access the collaborators tab within a speci
 You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collaborators​/{username}` to add collaborators to the project.
 
 
-#### Q: How to Upgrade from older versions of CDSW to CDSW-1.10.2?
+#### Q: How to Upgrade from older versions of CDSW to CDSW-1.10.2 (Applicable if Source is CDSW)?
 
 **A**: Cloudera Data Science Workbench only supports upgrades to version n from the previous two versions (n-1 and n-2). If you are using a lower version, you must first upgrade to version n-2, or n-1 and then upgrade to version n. Hence, identify the shortest path to upgrade to CDSW 1.10.2. Refer [this](https://docs.cloudera.com/cdsw/1.10.2/upgrade/topics/cdsw-upgrade-parcel.html)
 
