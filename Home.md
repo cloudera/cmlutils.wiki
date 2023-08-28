@@ -4,9 +4,9 @@ Below are tested and certified versions of the source and target of the various 
 
 Migration Type | Source Type | Source Version | Target Type | Target Version
 -- | -- | -- | -- | --
-CDSW - CML | CDSW | 1.10.2 | CML Public Cloud (AWS) | 2.0.40 & onwards
-CDSW - CML | CDSW | 1.10.2 | CML Private Cloud | 1.5.1-CHF1 & onwards
-CML - CML | CML Private Cloud | 1.5.0 | CML Private Cloud | 1.5.1-CHF1 & onwards
+CDSW - CML | CDSW | 1.10.2 & onwards | CML Public Cloud (AWS) | 2.0.40 & onwards
+CDSW - CML | CDSW | 1.10.2 & onwards | CML Private Cloud | 1.5.1-CHF1 & onwards
+CML - CML | CML Private Cloud | 1.5.0 & onwards | CML Private Cloud | 1.5.1-CHF1 & onwards
 
 For CDSW Upgrade to 1.10.2, please refer [FAQs](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-upgrade-from-older-versions-of-cdsw-to-cdsw-1102)
 
