@@ -41,4 +41,4 @@ There might be a possibility that SSH timeout can happen during Project Migratio
 
 ### RSync Connection Closed Issues at Bastion Host
 
-There might be a possibility that Bastion's Rsync might halt with `connection broken` error. Please make sure rsync version is >= 3.X 
+There might be a possibility that Bastion's Rsync might halt with `connection broken` error. In that case, make sure rsync version is upgraded to 3.X as rsync versions >= 3.X has got retry functionality inherently implemented when halted.
