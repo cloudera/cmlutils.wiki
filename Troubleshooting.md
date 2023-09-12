@@ -38,3 +38,7 @@ There might be a possibility that SSH timeout can happen during Project Migratio
       ServerAliveInterval 60 
        ServerAliveCountMax 30
      
+
+### RSync Connection Closed Issues at Bastion Host
+
+There might be a possibility that Bastion's Rsync might halt with `connection broken` error. Please make sure rsync version is >= 3.X 
