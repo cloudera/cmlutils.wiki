@@ -11,7 +11,7 @@
 # Automated Verification
 * After Migration you can run the below command to verify if the source and destination are same or not.
 
-```cmlutil project validate-migration -p <Project Name>```
+             ```cmlutil project validate-migration -p <Project Name>```
 
 The above command check:
 * Are the source and local files is same
