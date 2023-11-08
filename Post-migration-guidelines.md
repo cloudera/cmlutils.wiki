@@ -10,6 +10,7 @@
 
 # Automated Verification
 * After Migration you can run the below command to verify if the source and destination are same or not.
+
 ```cmlutil project validate-migration -p <Project Name>```
 
 The above command check:
