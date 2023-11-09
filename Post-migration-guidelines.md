@@ -9,14 +9,15 @@
 * Validate workloads running within the project. All the Models/Jobs/applications are created in paused or stopped state in the destination workspace, so all the artifacts should be restarted post migration. Before starting the Models, Jobs or Application in the destination workspace, the corresponding workloads should be stopped in the source workspace to avoid any data corruption if both are accessing the same data. 
 
 # Automated Verification
-* After Migration you can run the below command to verify if the source and destination are same or not.
+
+After the migration, you can execute the command below to validate the successful migration of the project. The provided command will validate the following:
+1. 1. The similarity of project files between the source and local directories.
+1. 1. The similarity of project files between the local directory and the destination.
+1. 1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
+1. 1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
 
 ```cmlutil project validate-migration -p <Project Name>```
 
-The above command check:
-* Are the source and local files is same
-* Are the local file and destination file is same
-* All Jobs, Models, and Applications present in the source are present in the destination
-* Is the metadata of Jobs, Models, and Application is same in source and destination
+
 
  
