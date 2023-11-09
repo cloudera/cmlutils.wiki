@@ -11,10 +11,10 @@
 # Automated Verification
 
 After the migration, you can execute the command below to validate the successful migration of the project. The provided command will validate the following:
-1. 1. The similarity of project files between the source and local directories.
-1. 1. The similarity of project files between the local directory and the destination.
-1. 1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
-1. 1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
+1. The similarity of project files between the source and local directories.
+1. The similarity of project files between the local directory and the destination.
+1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
+1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
 
 ```cmlutil project validate-migration -p <Project Name>```
 
