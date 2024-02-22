@@ -6,4 +6,4 @@
 * Logs for each project are collected inside the individual project directory.
 
 **Note**: Batch migration scripts are provided for reference, it is not a feature of the utility. Feel free to modify as per your requirement.
-Batch migration was certified with 50 projects with a batch size of 5 due to resource constraint
+Batch migration was certified with 50 projects with a batch size of 10 due to resource constraint
