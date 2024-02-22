@@ -5,4 +5,5 @@
 * In case of failure during batch migration, although the script can be rerun, however to speed up the execution of the batch it is recommended to delete all the project-names already exported or imported from the configuration file.
 * Logs for each project are collected inside the individual project directory.
 
-**Note**: Batch migration scripts are provided for reference, it is not a feature of the utility. Feel free to modify as per your requirement. 
+**Note**: Batch migration scripts are provided for reference, it is not a feature of the utility. Feel free to modify as per your requirement.
+**Disclaimer** Batch migration was certified with 50 projects with a batch size of 5 due to resource constraint
