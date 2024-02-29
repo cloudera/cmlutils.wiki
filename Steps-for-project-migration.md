@@ -113,7 +113,7 @@ Note: Project-name above should match one of the section names in the import-con
 
 * The project will be created in the destination workspace if it does not exist already.
 
-**Import with Validation**
+### Import with Validation
 
 * To import the project and trigger the validation run the following command:
 ```
