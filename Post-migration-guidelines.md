@@ -26,7 +26,7 @@ Before proceeding, ensure the following:
 
 ## Steps
 
-Follow these steps to validate projects using a CSV file:
+Follow these steps to validate projects migration using a CSV file:
 
 1. **Create a CSV File**: Create a CSV file using a text editor or spreadsheet software. Save the file with the extension `.csv`.
 
