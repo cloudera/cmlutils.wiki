@@ -122,8 +122,8 @@ or
 cmlutil project import -p "Project-B" -v
 ```
 This command will create a session in the source and use the check:
-The similarity of project files between the source and local directories.
-The similarity of project files between the local directory and the destination.
-The consistency in the count of Jobs, Models, and Applications between the source and destination.
-The similarity in the metadata of Project settings, Jobs, Models, and Applications between the source and destination.
+1. The similarity of project files between the source and local directories.
+1. The similarity of project files between the local directory and the destination.
+1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
+1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
  
