@@ -115,15 +115,16 @@ Note: Project-name above should match one of the section names in the import-con
 
 ### Import with Validation
 
-* To import the project and trigger the validation run the following command:
+* To import a project and initiate validation, execute the following commands:
 ```
 cmlutil project import -p "Project-A" -v 
 or
-cmlutil project import -p "Project-B" -v
+cmlutil project import -p "Project-B" --verify
 ```
-This command will create a session in the source and validate:
-1. The similarity of project files between the source and local directories.
-1. The similarity of project files between the local directory and the destination.
-1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
-1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
- 
+This command initiates a session in the source and validates the following aspects:
+1. Consistency of project files between the source and local directories.
+1. Consistency of project files between the local directory and the destination.
+1. Consistency in the count of Jobs, Models, and Applications between the source and destination.
+1. Consistency in the metadata of Jobs, Models, and Applications between the source and destination.
+
+These validations ensure the integrity and accuracy of the project import process.
