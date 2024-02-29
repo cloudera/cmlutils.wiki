@@ -121,7 +121,7 @@ cmlutil project import -p "Project-A" -v
 or
 cmlutil project import -p "Project-B" -v
 ```
-This command will create a session in the source and use the check:
+This command will create a session in the source and validate:
 1. The similarity of project files between the source and local directories.
 1. The similarity of project files between the local directory and the destination.
 1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
