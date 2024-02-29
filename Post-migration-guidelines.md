@@ -34,13 +34,14 @@ Follow these steps to validate projects migration using a CSV file:
 
    Example CSV file content:
 
-```Project-A,Project-B,Project-C ```
+       ``` Project-A,Project-B,Project-C ```
 
 3. **Save the CSV File**: Save the CSV file with the project names.
 
 4. **Run the Validation Command**: Open a terminal or command prompt and run the following command:
 
 ```cmlutil project validate-migration --project_csv <absolute_path_of_csv_file>```
+
 or
 
 ```cmlutil project validate-migration --pc <absolute_path_of_csv_file>```
