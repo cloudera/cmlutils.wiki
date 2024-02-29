@@ -111,4 +111,14 @@ cmlutil project import -p "Project-B"
 ```
 Note: Project-name above should match one of the section names in the import-config.ini file.
 
-* Project will be created in the destination workspace, if it does not exist already.
+* The project will be created in the destination workspace if it does not exist already.
+
+**Import with Validation**
+
+* To import the project and trigger the validation run the following command:
+```
+cmlutil project import -p "Project-A" -v 
+or
+cmlutil project import -p "Project-B" -v
+```
+This command will create a session in the source and check 
