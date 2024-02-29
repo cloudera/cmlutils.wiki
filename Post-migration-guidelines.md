@@ -16,10 +16,34 @@ After the migration, you can execute the command below to validate the successfu
 1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
 1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
 
-```cmlutil project validate-migration --project_csv <absol>```
+## Prerequisites
+
+Before proceeding, ensure the following:
+
+1. You have access to the `cmlutil` command-line utility.
+2. Python and the necessary dependencies are installed.
+3. You have a CSV file containing the names of projects to be validated.
+
+## Steps
+
+Follow these steps to validate projects using a CSV file:
+
+1. **Create a CSV File**: Create a CSV file using a text editor or spreadsheet software. Save the file with the extension `.csv`.
+
+2. **Format the CSV File**: In the CSV file, list the names of projects to be validated. Separate multiple project names with commas. Each project name should be in its own row.
+
+   Example CSV file content:
+
+```Project-A,Project-B,Project-C ```
+
+3. **Save the CSV File**: Save the CSV file with the project names.
+
+4. **Run the Validation Command**: Open a terminal or command prompt and run the following command:
+
+```cmlutil project validate-migration --project_csv <absolute_path_of_csv_file>```
 or
 
-```cmlutil project validate-migration --pc <Project Name>```
+```cmlutil project validate-migration --pc <absolute_path_of_csv_file>```
 
-
+Note: Replace <absolute_path_of_csv_file> with the absolute path of the CSV file you created in Step 1.
  
