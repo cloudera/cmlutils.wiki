@@ -34,7 +34,7 @@ Follow these steps to validate projects migration using a CSV file:
 
    Example CSV file content:
 
-       ``` Project-A,Project-B,Project-C ```
+       Project-A,Project-B,Project-C
 
 3. **Save the CSV File**: Save the CSV file with the project names.
 
