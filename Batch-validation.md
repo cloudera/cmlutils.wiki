@@ -1,0 +1,1 @@
+The CML Utility offers a convenient method for the migration of projects. However, for users migrating multiple projects, a wrapper script allows for batch migration validation. This script enables the validation of multiple projects in bulk, enhancing efficiency and scalability.
