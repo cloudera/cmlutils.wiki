@@ -65,6 +65,7 @@ Note: Project-name above should match one of the section names in the export-con
 
 * Folder with the project name will be created inside the output directory `(~/Documents/temp_dir)`. If the project folder already exists, then the data will be overwritten.
 * All the project files, artifacts and logs corresponding to the project will be downloaded in the project folder.
+* Export metrics JSON will be created that will have info related to the exported project
 
 ### Pre-Import Validations
 
@@ -112,6 +113,7 @@ cmlutil project import -p "Project-B"
 Note: Project-name above should match one of the section names in the import-config.ini file.
 
 * The project will be created in the destination workspace if it does not exist already.
+* Import metrics JSON will be created that will have info related to the imported project
 
 
 ### Import with Validation
