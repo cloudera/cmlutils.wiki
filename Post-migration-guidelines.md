@@ -52,5 +52,7 @@ During the automated verification process, it's essential to consider the follow
 
 - **Hidden Files or Continuously Updating Files:** If your project contains hidden files or files that are continuously updated, it's recommended to exclude such files from validation by adding them to the `.exportignore` file at the root of the source project. This ensures a more accurate comparison and prevents unnecessary discrepancies during the verification process.
 
+- **Runtime or Engine: ** It's worth noting that this tool does not undertake the validation of runtime or engine-related information between the source and destination. Hence, it remains the user's responsibility to ensure the accuracy and compatibility of such details.
+
 
 It's important to consider these limitations while interpreting the results of the automated verification process to ensure the accuracy and reliability of the migration.
