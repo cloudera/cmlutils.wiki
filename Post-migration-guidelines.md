@@ -40,11 +40,11 @@ or
 
         cmlutil project validate-migration --project_name <project name>
 
-Note: Replace project name with the project that is already imported
+Note: Replace the project name with the project that is already imported
 
-## Limitations:
+## Expected Behaviour:
 
-During the automated verification process, it's essential to consider the following limitations:
+During the automated verification process, it's essential to consider the following Behaviour:
 
 - **Job Dependencies Validation:** The migration command does not validate job dependencies at the source and destination. Ensure that all necessary job dependencies are manually verified to maintain workflow integrity.
 
