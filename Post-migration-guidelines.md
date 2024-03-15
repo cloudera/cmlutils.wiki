@@ -54,5 +54,7 @@ During the automated verification process, it's essential to consider the follow
 
 - **Runtime or Engine: ** It's worth noting that this tool does not undertake the validation of runtime or engine-related information between the source and destination. Hence, it remains the user's responsibility to ensure the accuracy and compatibility of such details.
 
+- **Model Delete: ** Models don't get instantly deleted it takes some time to get deleted so if the user trigger validation just after deleting the model they can still see models present 
+
 
 It's important to consider these limitations while interpreting the results of the automated verification process to ensure the accuracy and reliability of the migration.
