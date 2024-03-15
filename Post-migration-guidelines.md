@@ -31,6 +31,8 @@ Follow these steps to validate project migration:
 
 1. **Run the Validation Command**: Open a terminal or command prompt and run the following command:
 
+If you wish to skip certain files or directories during validation, add the details in .exportignore file at the root of Source project (i.e. /home/cdsw). The .exportignore file follows the same semantics as that of .gitgnore.
+
 ```cmlutil project validate-migration -p <project name>```
 
 or
