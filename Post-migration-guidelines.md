@@ -40,7 +40,7 @@ or
 
         cmlutil project validate-migration --project_name <project name>
 
-Note: Replace <project name> with the project that is already imported
+Note: Replace project name with the project that is already imported
 
 ## Limitations:
 
