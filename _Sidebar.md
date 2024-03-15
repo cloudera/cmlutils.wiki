@@ -5,6 +5,7 @@
   * [**Steps for project migration**](./Steps-for-project-migration)
   * [**Post migration guidelines**](./Post-migration-guidelines)
   * [**Batch migration**](./Batch-migration)
+  * [**Batch validation**](./Batch-validation)
   * [**Troubleshooting**](./Troubleshooting)
   * [**FAQs**](./FAQs)
 
