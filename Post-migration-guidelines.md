@@ -23,6 +23,7 @@ Before proceeding, ensure the following:
 
 1. You have access to the `cmlutil` command-line utility.
 2. Python and the necessary dependencies are installed.
+3. Project details are added in export-config.ini and import-config.ini
 
 ## Steps
 
@@ -33,11 +34,11 @@ Follow these steps to validate project migration:
 
 Note: If you wish to skip certain files or directories during validation, add the details in .exportignore file at the root of Source project (i.e. /home/cdsw). The .exportignore file follows the same semantics as that of .gitgnore.
 
-```cmlutil project validate-migration -p <project name>```
+       cmlutil project validate-migration -p <project name>
 
 or
 
-```cmlutil project validate-migration --project_name <project name>```
+        cmlutil project validate-migration --project_name <project name>
 
 Note: Replace <project name> with the project that is already imported
 
