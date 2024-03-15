@@ -40,3 +40,16 @@ or
 ```cmlutil project validate-migration --project_name <project name>```
 
 Note: Replace <project name> with the project that is already imported
+
+## Limitations:
+
+During the automated verification process, it's essential to consider the following limitations:
+
+- **Job Dependencies Validation:** The migration command does not validate job dependencies at the source and destination. Ensure that all necessary job dependencies are manually verified to maintain workflow integrity.
+
+- **Environment Variables:** The verification process does not validate environment variables, as these variables may differ between the source and destination project. Manually verify any environment-specific configurations or variables to ensure proper functionality.
+
+- **Hidden Files or Continuously Updating Files:** If your project contains hidden files or files that are continuously updated, it's recommended to exclude such files from validation by adding them to the `.exportignore` file at the root of the source project. This ensures a more accurate comparison and prevents unnecessary discrepancies during the verification process.
+
+
+It's important to consider these limitations while interpreting the results of the automated verification process to ensure the accuracy and reliability of the migration.
