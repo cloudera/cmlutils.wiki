@@ -18,5 +18,7 @@ Expected Fix Timeline:
 
 Migration Type | Source Type | Source Version | Target Type | Target Version
 
+-- | -- | -- | -- | --
+
 CML Public Cloud | CML2024.04-1 |
 CML Private Cloud | PvC 1.5.4 |
