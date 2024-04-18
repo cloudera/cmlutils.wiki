@@ -17,6 +17,8 @@ After the migration, you can execute the command below to validate the successfu
 1. The consistency in the count of Jobs, Models, and Applications between the source and destination.
 1. The similarity in the metadata of Jobs, Models, and Applications between the source and destination.
 
+
+
 ## Prerequisites
 
 Before proceeding, ensure the following:
@@ -24,6 +26,7 @@ Before proceeding, ensure the following:
 1. You have access to the `cmlutil` command-line utility.
 2. Python and the necessary dependencies are installed.
 3. Project details are added in export-config.ini and import-config.ini
+4. Please make sure not to make any changes to source and destination before starting validation
 
 ## Steps
 
@@ -42,7 +45,7 @@ or
 
 Note: Replace the project name with the project that is already imported
 
-## Expected Behaviour:
+## Out of scope:
 
 During the automated verification process, it's essential to consider the following Behaviour:
 
@@ -53,8 +56,6 @@ During the automated verification process, it's essential to consider the follow
 - **Hidden Files or Continuously Updating Files:** If your project contains hidden files or files that are continuously updated, it's recommended to exclude such files from validation by adding them to the `.exportignore` file at the root of the source project. This ensures a more accurate comparison and prevents unnecessary discrepancies during the verification process.
 
 - **Runtime or Engine:** It's worth noting that this tool does not undertake the validation of runtime or engine-related information between the source and destination. Hence, it remains the user's responsibility to ensure the accuracy and compatibility of such details.
-
-- **Model Delete:** Models don't get instantly deleted it takes some time to get deleted so if the user trigger validation just after deleting the model they can still see models present 
 
 
 It's important to consider these limitations while interpreting the results of the automated verification process to ensure the accuracy and reliability of the migration.
