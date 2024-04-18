@@ -10,3 +10,10 @@ CML - CML | CML Private Cloud | 1.5.0 & onwards | CML Private Cloud | 1.5.1-CHF1
 
 For CDSW Upgrade to 1.10.2, please refer [FAQs](https://github.com/cloudera/cmlutils/wiki/FAQs#q-how-to-upgrade-from-older-versions-of-cdsw-to-cdsw-1102)
 
+
+
+Known Issues:
+CDV Applications are failing to be imported to the destination workspace
+Expected Fix Timeline:
+CML Public Cloud | CML2024.04-1 |
+CML Private Cloud | PvC 1.5.4 |
