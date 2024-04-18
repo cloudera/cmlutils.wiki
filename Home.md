@@ -18,13 +18,6 @@ CDV Applications are failing to be imported to the destination workspace
 
 Expected Fix Timeline:
 
-*CML Public Cloud* - CML2024.04-1 
-
-*CML Private Cloud* -  PvC 1.5.4 
-
-
-
-| First Header  | Second Header |
+| *CML Public Cloud*  | *CML Private Cloud* |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| CML2024.04-1   | PvC 1.5.4   |
