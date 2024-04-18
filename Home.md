@@ -22,3 +22,9 @@ Expected Fix Timeline:
 | *CML Public Cloud*  | *CML Private Cloud* |
 | ------------- | ------------- |
 | CML2024.04-1   | PvC 1.5.4   |
+
+
+| Issue | *CML Public Cloud* | *CML Private Cloud* |
+| :---         |     :---:      |          ---: |
+| CDV Applications are failing to be imported to the destination workspace   | CML2024.04-1      | PvC 1.5.4    |
+| git diff     | git diff       | git diff      |
