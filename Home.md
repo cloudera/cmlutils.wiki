@@ -15,5 +15,8 @@ For CDSW Upgrade to 1.10.2, please refer [FAQs](https://github.com/cloudera/cmlu
 Known Issues:
 CDV Applications are failing to be imported to the destination workspace
 Expected Fix Timeline:
+
+Migration Type | Source Type | Source Version | Target Type | Target Version
+
 CML Public Cloud | CML2024.04-1 |
 CML Private Cloud | PvC 1.5.4 |
