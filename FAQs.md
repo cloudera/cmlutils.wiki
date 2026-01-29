@@ -62,20 +62,21 @@ To add collaborators through the UI, access the collaborators tab within a speci
 
 You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collaborators​/{username}` to add collaborators to the project.
 
+#### Q: After import, Why do I not see any environment variables in model deployment in the destination cluster?
+
+##### Source
+
+<img width="676" height="343" alt="image" src="https://github.com/user-attachments/assets/b638739a-84eb-4a56-b1e7-f8e8a1f60ac6" />
+
+##### Destination
+
+<img width="670" height="368" alt="image" src="https://github.com/user-attachments/assets/ce763985-fd55-4e3f-b9c7-287e36a155f2" />
+
+**A**: This is expected. After the import, the models will be available in the destination, but it won't be in a started state. The users must click 'Deploy New Build' button and manually configure environment variables while deploying the model.
 
 #### Q: How to Upgrade from older versions of CDSW to CDSW-1.10.2 (Applicable if Source is CDSW)?
 
 **A**: Cloudera Data Science Workbench only supports upgrades to version n from the previous two versions (n-1 and n-2). If you are using a lower version, you must first upgrade to version n-2, or n-1 and then upgrade to version n. Hence, identify the shortest path to upgrade to CDSW 1.10.2. Refer [this](https://docs.cloudera.com/cdsw/1.10.2/upgrade/topics/cdsw-upgrade-parcel.html)
-
-#### Q: After import, Why do I not see any environment variables in model deployment in the destination cluster?
-
-Source:
-<img width="676" height="343" alt="image" src="https://github.com/user-attachments/assets/b638739a-84eb-4a56-b1e7-f8e8a1f60ac6" />
-
-Destination:
-<img width="670" height="368" alt="image" src="https://github.com/user-attachments/assets/ce763985-fd55-4e3f-b9c7-287e36a155f2" />
-
-**A**: This is expected. After the import, the models will be available in the destination, but it won't be in a started state. The users must click 'Deploy New Build' button and manually configure environment variables while deploying the model.
 
 If you are on older version than 1.10.2 and need to know the supported upgrade paths, please reach out to <peter.ableda@cloudera.com> and <chrisv@cloudera.com>
 
