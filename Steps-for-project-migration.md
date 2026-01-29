@@ -104,6 +104,8 @@ apiv1_key=user-2-api-key
 > 4. output_dir: temporary directory on the local machine from where the project will be uploaded. (Mandatory)
 > 5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
 
+* If you encounter read-only file system errors during import (e.g., for `.snapshot` directories), create `.importignore` file in `<project-name>/project-data/` directory and add problematic paths. The `.importignore` file follows the same semantics as that of `.gitgnore`.
+
 * To import the project run the following command:
 ```
 cmlutil project import -p "Project-A" 
