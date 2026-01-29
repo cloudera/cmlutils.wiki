@@ -2,6 +2,10 @@
 
 **A**: The CLI tool recognises a file named `.exportignore` in which you can specify the files/directories either in full or through patterns. You would have to create this file at the root of the CDSW/CML project (i.e., /home/cdsw) before running the export sub-command. The `.exportignore` file follows the same semantics as that of [.gitgnore](https://git-scm.com/docs/gitignore).
 
+#### Q: I'm getting "Read-only file system" errors during import. How do I fix this?
+
+**A**: If you encounter read-only file system errors (commonly for `.snapshot` directories), you can create a `.importignore` file in the `<project-name>/project-data/` directory. Add the problematic paths to this file and re-run the import command. The `.importignore` file follows the same semantics as that of [.gitgnore](https://git-scm.com/docs/gitignore).
+
 
 #### Q: How to fix the error "REMOTE HOST IDENTIFICATION HAS CHANGED!" or "HOST KEY VERIFICATION FAILED"?
 
