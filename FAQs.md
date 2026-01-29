@@ -62,7 +62,7 @@ To add collaborators through the UI, access the collaborators tab within a speci
 
 You can also use the PUT API `/api​/v2​/projects​/{project_id}​/collaborators​/{username}` to add collaborators to the project.
 
-#### Q: After import, Why do I not see any environment variables in model deployment in the destination cluster?
+#### Q: After the import, Why do I not see any environment variables in model deployment in the destination cluster?
 
 ##### Source
 
