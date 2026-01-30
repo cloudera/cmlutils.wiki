@@ -28,7 +28,7 @@ python3 -m pip install git+https://github.com/cloudera/cmlutils@<branch-name>
 ### Export steps:
 * Create `export-config.ini` file inside `<home-dir>/.cmlutils` directory. Inside the `export-config.ini` file, create a section for each project, where you can include project-specific configurations. For common configurations shared across projects, place them in the DEFAULT section.
 * Example export-config.ini file:
-```
+```ini
 [DEFAULT]
 url=<Source-Workspace-url>
 output_dir=~/Documents/temp_dir
@@ -44,14 +44,22 @@ apiv1_key=user1-api-key
 username=user-2
 apiv1_key=user-2-api-key
 
-[Project-C] # Uses [DEFAULT] configuration as it doesn't have specific configuration
+[Project-C] ; Uses [DEFAULT] configuration as it doesn't have specific configuration
+
+[Project-D owned by another user]
+owner_username=<project-owner-username> ; optional. Required only when the workbench project is owned by someone else (user or team) other than the cmlutil user.
+
+[Project-E with insecure connection]
+skip_tls_verification=true ; optional. Set to true to skip TLS certificate verification for untrusted/self-signed certificates.
 ```
 > Configuration used:
-> 1. username: username of the user who is migrating the project. (Mandatory)
-> 2. url: Source workspace URL (Mandatory)
-> 3. apiv1_key: Source API v1/Legacy API key (Mandatory)
-> 4. output_dir: temporary directory on the local machine where the project data/metadata would be stored. (Mandatory)
-> 5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
+> 1. **username**: Username of the user who is migrating the project (the cmlutil user). (Mandatory)
+> 2. **url**: Source workspace URL. (Mandatory)
+> 3. **apiv1_key**: Source API v1/Legacy API key. (Mandatory)
+> 4. **output_dir**: Temporary directory on the local machine where the project data/metadata would be stored. (Mandatory)
+> 5. **ca_path**: Path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and SSL certificate verification fails. Issue is generally seen with MacOS. (Optional)
+> 6. **owner_username**: Username of the actual project owner (if different from the cmlutil user). Use this when migrating projects owned by other users or teams. The cmlutil user must have write access to the project. The original owner information is preserved and will be restored during import if the user exists in the destination workspace. (Optional)
+> 7. **skip_tls_verification**: Set to `true` to skip TLS/SSL certificate verification. Useful for workspaces with self-signed or untrusted certificates. Can be set globally in DEFAULT section or per-project. (Optional)
 
 * If you wish to skip certain files or directories during export, create `.exportignore` file at the root of Source project (i.e. /home/cdsw). The `.exportignore` file follows the same semantics as that of `.gitgnore`.
 
@@ -79,7 +87,7 @@ Note: Project-name above should match one of the section names in the export-con
 
 Example file:
 
-```
+```ini
 [DEFAULT]
 url=<Destination-Workspace-url>
 output_dir=~/Documents/temp_dir
@@ -95,14 +103,20 @@ apiv1_key=user-1-api-key
 username=user-2
 apiv1_key=user-2-api-key
 
-[Project-C] # Uses [DEFAULT] configuration as it doesn't have specific configuration
+[Project-C] ; Uses [DEFAULT] configuration as it doesn't have specific configuration
+
+[Project-D with insecure connection]
+skip_tls_verification=true ; optional. Set to true to skip TLS certificate verification for untrusted/self-signed certificates.
 ```
 > Configuration used:
-> 1. username: username of a user who is migrating the project. (Mandatory)
-> 2. url: Target workspace URL (Mandatory)
-> 3. apiv1_key: Target API v1/Legacy API key (Mandatory)
-> 4. output_dir: temporary directory on the local machine from where the project will be uploaded. (Mandatory)
-> 5. ca_path: path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and ssl certificate verification fails. Issue is generally seen with MacOS. (Optional)
+> 1. **username**: Username of the user who is migrating the project. (Mandatory)
+> 2. **url**: Target workspace URL. (Mandatory)
+> 3. **apiv1_key**: Target API v1/Legacy API key. (Mandatory)
+> 4. **output_dir**: Temporary directory on the local machine from where the project will be uploaded. (Mandatory)
+> 5. **ca_path**: Path to a CA (Certifying Authority) bundle to use, in case python is not able to pick up CA from the system and SSL certificate verification fails. Issue is generally seen with MacOS. (Optional)
+> 6. **skip_tls_verification**: Set to `true` to skip TLS/SSL certificate verification. Useful for workspaces with self-signed or untrusted certificates. Can be set globally in DEFAULT section or per-project. (Optional)
+>
+> **Note on Ownership Transfer**: During import, if the project was originally owned by a different user (as recorded during export), the tool will attempt to transfer ownership to that user in the destination workspace. If the original owner doesn't exist in the destination workspace, the tool will log a message and the project will remain owned by the cmlutil user.
 
 * If you encounter read-only file system errors during import (e.g., for `.snapshot` directories), create `.importignore` file in `<project-name>/project-data/` directory and add problematic paths. The `.importignore` file follows the same semantics as that of `.gitgnore`.
 
