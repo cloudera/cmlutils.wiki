@@ -147,3 +147,59 @@ This command initiates a session in the source and validates the following aspec
 1. Consistency in the metadata of Jobs, Models, and Applications between the source and destination.
 
 These validations ensure the integrity and accuracy of the project import process.
+### Enhanced Logging and Verbose Mode
+CMLutils supports enhanced logging with a `--verbose` flag to provide detailed visibility into API calls, file transfers, and migration operations.
+
+### Usage
+Add the `--verbose` flag to any project command to enable detailed logging:
+```
+# Export with verbose logging
+cmlutil project export --project_name my_project --verbose
+
+# Import with verbose logging  
+cmlutil project import --project_name my_project --verbose
+
+# Import with verification and verbose logging
+cmlutil project import --project_name my_project --verify --verbose
+
+# Validate migration with verbose logging
+cmlutil project validate-migration --project_name my_project --verbose
+```
+### Logging Levels
+**Normal Mode (default):**
+* INFO level logging
+* Basic operation status and progress
+* Error messages and warnings
+* Success/failure notifications
+
+**Verbose Mode (--verbose flag):**
+* DEBUG level logging (includes all normal mode logging)
+* API Call Details: HTTP method, URL, request/response bodies, timing
+* File Transfer Details: Source/destination paths, rsync commands, retry attempts
+* Migration Progress: Model/job/application creation steps, runtime selection logic
+* Performance Metrics: Operation timing and API response times
+### What Verbose Mode Shows
+
+**API Call Logging**
+```
+18/05/2026 18:07:24 - DEBUG - QEAS CDV Test project - Verbose mode enabled - additional API call details will be logged
+18/05/2026 18:07:24 - INFO - QEAS CDV Test project - Endpoint: /api/v1/users/admin/projects-summary?    all=true&scope=all&context=admin&sortColumn=updated_at&projectName=QEAS CDV Test project&limit=30&offset=0
+```
+
+**File Transfer Logging**
+
+```
+18/05/2026 18:08:18 - INFO - QEAS CDV Test project - Transfering files over ssh from sshport 51771
+18/05/2026 18:08:18 - DEBUG - QEAS CDV Test project - Transfer details - Source: cdsw@localhost:/home/cdsw/, Destination: /Users/sarmistha.mohanty/Documents/cmlutils-final/cmlutils-logs/QEAS CDV Test project/project-data, SSH Port: 51771
+18/05/2026 18:08:18 - DEBUG - QEAS CDV Test project - Using exclude file: /Users/sarmistha.mohanty/Documents/cmlutils-final/cmlutils-logs/QEAS CDV Test project/.exportignore
+18/05/2026 18:08:18 - DEBUG - QEAS CDV Test project - Retry limit set to: 3
+18/05/2026 18:08:18 - INFO - QEAS CDV Test project - Exclude file path is provided for file transfer
+Transfer starting: 566 files
+```
+
+**Migration Progress**
+
+```
+18/05/2026 18:09:57 - INFO - QEAS CDV Test project - Successfully restored visibility of project QEAS CDV Test project to private
+✔ Import of Project QEAS CDV Test project Successful
+```
